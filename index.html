@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="수원시 청소년을 위한 점프프렌즈·Wee클래스 상담 연계 페이지" />
+  <title>점프프렌즈 × Wee클래스</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Pretendard:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#top" aria-label="점프프렌즈 홈">
+      <span class="brand-mark">J</span>
+      <span>
+        <strong>점프프렌즈</strong>
+        <small>마음이 가벼워지는 첫걸음</small>
+      </span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="주요 메뉴">
+      <a href="#process">상담받는 방법</a>
+      <a href="#school">학교 상담 연결</a>
+      <a href="#faq">자주 묻는 질문</a>
+    </nav>
+
+    <a class="mini-cta" href="#start">상담 시작</a>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">수원시 청소년 마음건강 연결 서비스</span>
+        <h1>
+          혼자 고민하지 말고,<br />
+          <em>가까운 어른과 연결돼요.</em>
+        </h1>
+        <p>
+          점프프렌즈에서 고민을 남기면 전문상담기관 또는
+          재학 중인 학교의 Wee클래스와 안전하게 연결할 수 있어요.
+        </p>
+
+        <div class="hero-actions">
+          <a class="primary-btn" href="#start">지금 상담 연결하기</a>
+          <button class="text-btn" type="button" data-scroll="#process">
+            상담 과정 먼저 보기 <span>→</span>
+          </button>
+        </div>
+
+        <div class="trust-row">
+          <span>✓ 상담 내용 비밀보장</span>
+          <span>✓ 원하는 방식으로 신청</span>
+          <span>✓ 학교 연계 여부 직접 선택</span>
+        </div>
+      </div>
+
+      <div class="hero-visual" aria-hidden="true">
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
+
+        <div class="chat-card card-one">
+          <span class="avatar mint">나</span>
+          <p>요즘 학교 가는 게 너무 버거워요.</p>
+        </div>
+
+        <div class="chat-card card-two">
+          <span class="avatar purple">상담</span>
+          <p>괜찮아요. 어떤 방식이 편한지부터 같이 정해봐요.</p>
+        </div>
+
+        <div class="main-illustration">
+          <div class="face">
+            <span class="eye left"></span>
+            <span class="eye right"></span>
+            <span class="smile"></span>
+          </div>
+          <div class="leaf leaf-a"></div>
+          <div class="leaf leaf-b"></div>
+          <div class="spark spark-a">✦</div>
+          <div class="spark spark-b">✦</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="quick-check">
+      <div>
+        <span class="section-label">오늘의 마음 체크</span>
+        <h2>지금 내 마음은 어떤가요?</h2>
+      </div>
+
+      <div class="mood-buttons" role="group" aria-label="현재 기분 선택">
+        <button type="button" data-mood="괜찮아요">🙂<span>괜찮아요</span></button>
+        <button type="button" data-mood="조금 지쳐요">😐<span>조금 지쳐요</span></button>
+        <button type="button" data-mood="많이 힘들어요">😢<span>많이 힘들어요</span></button>
+        <button type="button" data-mood="잘 모르겠어요">🌫️<span>잘 모르겠어요</span></button>
+      </div>
+
+      <p id="moodMessage" class="mood-message" aria-live="polite"></p>
+    </section>
+
+    <section class="process-section" id="process">
+      <div class="section-heading">
+        <span class="section-label">HOW IT WORKS</span>
+        <h2>상담 연결은 어렵지 않아요</h2>
+        <p>학생이 선택권을 갖고, 필요한 만큼만 정보를 입력하는 방식입니다.</p>
+      </div>
+
+      <div class="steps">
+        <article class="step-card">
+          <span class="step-number">01</span>
+          <div class="step-icon">✎</div>
+          <h3>간단한 고민 작성</h3>
+          <p>정리되지 않은 마음도 괜찮아요. 지금 가장 힘든 점만 적어주세요.</p>
+        </article>
+
+        <article class="step-card featured">
+          <span class="step-number">02</span>
+          <div class="step-icon">⇄</div>
+          <h3>연결 방식 선택</h3>
+          <p>점프프렌즈 전문상담, 학교 Wee클래스, 전화·채팅 중 선택해요.</p>
+        </article>
+
+        <article class="step-card">
+          <span class="step-number">03</span>
+          <div class="step-icon">♡</div>
+          <h3>상담 일정 안내</h3>
+          <p>신청 내용을 확인한 뒤, 편한 시간과 방법으로 상담을 안내해요.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="connection-section" id="school">
+      <div class="connection-card school-card">
+        <span class="card-kicker">학교 안에서 편하게</span>
+        <h2>우리 학교 Wee클래스와 연결</h2>
+        <p>
+          학교 안에서 직접 만나 상담받고 싶다면 Wee클래스 연계를 선택할 수 있어요.
+          담임교사를 거치지 않고 상담 가능 여부를 확인하는 흐름으로 설계했습니다.
+        </p>
+        <ul>
+          <li>재학 중인 학교 검색</li>
+          <li>희망 상담 시간 선택</li>
+          <li>연계 전 개인정보 제공 범위 확인</li>
+        </ul>
+        <button class="secondary-btn" type="button" data-scroll="#start">학교 상담 신청하기</button>
+      </div>
+
+      <div class="connection-card outside-card">
+        <span class="card-kicker">학교 밖에서 조용히</span>
+        <h2>점프프렌즈 전문상담 연결</h2>
+        <p>
+          학교에 알리지 않고 먼저 상담받고 싶을 때 선택할 수 있어요.
+          상담 후 본인이 원할 경우에만 학교나 지역기관으로 연계합니다.
+        </p>
+        <div class="contact-chips">
+          <span>채팅 상담</span>
+          <span>전화 상담</span>
+          <span>대면 상담</span>
+        </div>
+        <button class="outline-btn" type="button" data-scroll="#start">전문상담 신청하기</button>
+      </div>
+    </section>
+
+    <section class="form-section" id="start">
+      <div class="form-intro">
+        <span class="section-label">START</span>
+        <h2>나에게 맞는 상담을 찾아볼까요?</h2>
+        <p>
+          아래 내용은 연결을 위한 기본 정보입니다.
+          실제 서비스에서는 개인정보 보호정책과 보호자 동의 기준을 함께 안내해야 합니다.
+        </p>
+
+        <div class="safety-note">
+          <strong>지금 당장 위험하거나 다칠 것 같다면</strong>
+          <p>온라인 신청보다 112, 119 또는 가까운 보호자와 즉시 연결해 주세요.</p>
+        </div>
+      </div>
+
+      <form class="consult-form" id="consultForm">
+        <div class="form-grid">
+          <label>
+            <span>상담받고 싶은 사람</span>
+            <select name="target" required>
+              <option value="">선택해 주세요</option>
+              <option>나 자신</option>
+              <option>친구</option>
+              <option>가족</option>
+            </select>
+          </label>
+
+          <label>
+            <span>연령대</span>
+            <select name="age" required>
+              <option value="">선택해 주세요</option>
+              <option>초등학생</option>
+              <option>중학생</option>
+              <option>고등학생</option>
+              <option>학교 밖 청소년</option>
+              <option>대학생·청년</option>
+            </select>
+          </label>
+        </div>
+
+        <fieldset>
+          <legend>원하는 상담 방식</legend>
+          <div class="choice-grid">
+            <label class="choice-card">
+              <input type="radio" name="route" value="Wee클래스" required />
+              <span class="choice-icon">🏫</span>
+              <strong>학교 Wee클래스</strong>
+              <small>학교에서 직접 상담</small>
+            </label>
+
+            <label class="choice-card">
+              <input type="radio" name="route" value="점프프렌즈" />
+              <span class="choice-icon">💬</span>
+              <strong>점프프렌즈</strong>
+              <small>외부 전문상담 연결</small>
+            </label>
+
+            <label class="choice-card">
+              <input type="radio" name="route" value="잘 모르겠어요" />
+              <span class="choice-icon">🧭</span>
+              <strong>잘 모르겠어요</strong>
+              <small>상담사가 함께 선택</small>
+            </label>
+          </div>
+        </fieldset>
+
+        <label class="full-label">
+          <span>어떤 고민이 있나요?</span>
+          <textarea name="story" rows="5" maxlength="500" placeholder="예: 친구 관계 때문에 학교 가는 것이 부담스러워요. 자세히 쓰지 않아도 괜찮아요." required></textarea>
+          <small><span id="charCount">0</span>/500</small>
+        </label>
+
+        <label class="privacy-check">
+          <input type="checkbox" required />
+          <span>상담 연결을 위한 개인정보 수집·이용 안내를 확인했습니다.</span>
+        </label>
+
+        <button class="submit-btn" type="submit">상담 연결 요청하기</button>
+        <p class="form-result" id="formResult" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="faq-section" id="faq">
+      <div class="section-heading left">
+        <span class="section-label">FAQ</span>
+        <h2>궁금한 점이 있나요?</h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary>학교에 상담 내용이 모두 전달되나요?</summary>
+          <p>아니요. 학교 연계 전에 전달 범위를 학생이 확인하고 동의하도록 설계할 수 있습니다. 다만 안전과 관련된 긴급상황에서는 보호조치가 우선될 수 있습니다.</p>
+        </details>
+
+        <details>
+          <summary>담임 선생님을 거치지 않고 신청할 수 있나요?</summary>
+          <p>페이지에서는 Wee클래스에 직접 상담을 요청하는 흐름을 기본으로 제안합니다. 실제 운영 방식은 학교 및 교육지원청 협의가 필요합니다.</p>
+        </details>
+
+        <details>
+          <summary>어떤 고민으로 상담받을 수 있나요?</summary>
+          <p>학교생활, 친구·가족 관계, 진로, 불안, 우울, 스트레스처럼 일상에서 겪는 다양한 고민을 이야기할 수 있습니다.</p>
+        </details>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="footer-brand">
+      <span class="brand-mark small">J</span>
+      <div>
+        <strong>점프프렌즈 × Wee클래스</strong>
+        <p>청소년의 마음이 필요한 곳에 닿도록</p>
+      </div>
+    </div>
+    <p class="prototype-note">본 페이지는 서비스 개선 제안용 웹 프로토타입입니다.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
